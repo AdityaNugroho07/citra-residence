@@ -1,0 +1,10 @@
+
+{
+    frankenphp
+}
+
+:{$PORT:10000} {
+    root * /app/public
+    encode zstd br gzip
+    php_server
+}

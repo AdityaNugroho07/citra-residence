@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+/vendor
+/node_modules
+
+.git
+.gitignore
+
+/storage/logs/*
+storage/framework/sessions/*
+storage/framework/views*
+
+/test
+.phpunit.cache
